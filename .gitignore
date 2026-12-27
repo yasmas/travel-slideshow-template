@@ -1,0 +1,8 @@
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc
+.venv/
+# Your originals' local masters and music; never committed.
+Source/
+Web/tools/asset_stamps.json

@@ -1,0 +1,78 @@
+{
+  "title": "Philippines · December 2025",
+  "place": "PHILIPPINES",
+  "when": "DECEMBER 2025",
+  "shortName": "Philippines",
+  "description": "Sample travel slideshow: Manila, Boracay and El Nido.",
+
+  "originals": "/path/to/your/photos",
+  "utcOffset": "+08:00",
+  "photoMaxEdge": 2560,
+
+  "opening": {
+    "photos": ["DSCF7364", "IMG_3029"],
+    "lines": ["Our Trip to", "the Philippines"],
+    "subtitle": "Three islands, one suitcase",
+    "year": "2025",
+    "duration": 16
+  },
+
+  "map": {
+    "box": {"west": 113.6, "east": 126.8, "south": 8.6, "north": 17.0},
+    "kicker": "THE ROUTE · DECEMBER 2025",
+    "title": "Three stops, three islands",
+    "places": {
+      "manila": {"name": "Manila", "lon": 120.98, "lat": 14.60},
+      "boracay": {"name": "Boracay", "lon": 121.93, "lat": 11.97},
+      "elnido": {"name": "El Nido", "lon": 119.40, "lat": 11.18, "label": "left"}
+    },
+    "legs": [
+      {"from": "manila", "to": "boracay", "mode": "plane"},
+      {"from": "boracay", "to": "elnido", "mode": "plane"}
+    ],
+    "duration": 7
+  },
+
+  "chapters": [
+    {"first": "IMG_2732", "title": "Manila", "subtitle": "Old walls and city lights"},
+    {"first": "DSCF6579", "title": "Boracay", "subtitle": "White Beach and sails at sunset"},
+    {"first": "DSCF7364", "title": "El Nido", "subtitle": "Limestone islands of Bacuit Bay"}
+  ],
+
+  "captions": {
+    "DSCF6300": "Inside Intramuros, the old walled city",
+    "IMG_3029": "Paraw sailboats at sunset",
+    "DSCF7499": "Island hopping on Bacuit Bay"
+  },
+  "names": {},
+
+  "videos": {
+    "DSCF7449": {"after": "DSCF7452", "rating": 3, "volume": 0}
+  },
+
+  "tickers": [
+    {"start": "DSCF7452", "end": "DSCF7526", "label": "El Nido", "lines": [
+      "Limestone cliffs rise straight from the sea",
+      "Traditional outrigger boats are called bangkas"
+    ]}
+  ],
+
+  "music": [
+    {"file": "sample-sunrise.m4a", "title": "Sample Tune: Sunrise", "artist": "Generated", "at": "opening", "clip": [0, 64]},
+    {"file": "sample-lagoon.m4a", "title": "Sample Tune: Lagoon", "artist": "Generated", "at": "DSCF6789", "clip": [0, 76]}
+  ],
+
+  "credits": {
+    "sections": [
+      ["The Travelers", ["Your Name & Friends"]],
+      ["With thanks to", ["Your Guide", {"text": "Everyone who joined along the way", "small": true}]]
+    ],
+    "pass": {"airline": "ISLAND AIR", "from": "MNL", "to": "ENI", "stub": [["GATE", "25"], ["SEAT", "DEC"], ["CLASS", "FIRST"]]}
+  },
+
+  "closing": {
+    "kicker": "PHILIPPINES · DECEMBER 2025",
+    "title": "Maraming salamat",
+    "subtitle": "Thank you, and see you on the next island"
+  }
+}

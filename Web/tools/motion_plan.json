@@ -1,0 +1,54 @@
+{
+  "DSCF6300": {
+    "mode": "zoom-in",
+    "scale": 1.025
+  },
+  "DSCF6506": {
+    "mode": "zoom-in",
+    "scale": 1.025
+  },
+  "DSCF6512": {
+    "mode": "zoom-out",
+    "scale": 1.025
+  },
+  "DSCF6579": {
+    "mode": "zoom-in",
+    "scale": 1.015
+  },
+  "DSCF6719": {
+    "direction": "right",
+    "mode": "pan",
+    "scale": 1.018
+  },
+  "DSCF6789": {
+    "direction": "left",
+    "mode": "pan",
+    "scale": 1.018
+  },
+  "DSCF7364": {
+    "mode": "zoom-out",
+    "scale": 1.025
+  },
+  "DSCF7452": {
+    "direction": "left",
+    "mode": "pan",
+    "scale": 1.018
+  },
+  "DSCF7499": {
+    "mode": "zoom-in",
+    "scale": 1.015
+  },
+  "DSCF7526": {
+    "mode": "zoom-in",
+    "scale": 1.015
+  },
+  "IMG_2732": {
+    "mode": "zoom-in",
+    "scale": 1.025
+  },
+  "IMG_3029": {
+    "direction": "right",
+    "mode": "pan",
+    "scale": 1.018
+  }
+}
